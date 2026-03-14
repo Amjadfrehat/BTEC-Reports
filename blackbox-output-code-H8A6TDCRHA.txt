@@ -1,0 +1,9 @@
+btec-reports/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── images/
+│   └── (صور اختيارية)
+└── README.md

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بيع تقارير BTEC - وطني ودولي | أفضل الأسعار</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background: rgba(255,255,255,0.95);
+            padding: 20px 0;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .logo {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #764ba2;
+            text-align: center;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23667eea" width="1200" height="600"/><circle fill="%23764ba2" opacity="0.3" cx="200" cy="150" r="100"/><circle fill="%23f093fb" opacity="0.4" cx="1000" cy="400" r="150"/><path fill="%23f5576c" opacity="0.2" d="M0 500 Q300 300 600 500 T1200 500 V600 H0 Z"/></svg>');
+            background-size: cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            margin-bottom: 50px;
+        }
+        .hero h1 {
+            font-size: 3.5em;
+            margin-bottom: 20px;
+            animation: fadeInUp 1s ease;
+        }
+        .hero p {
+            font-size: 1.5em;
+            margin-bottom: 30px;
+        }
+        .whatsapp-btn {
+            display: inline-block;
+            background: #25D366;
+            color: white;
+            padding: 20px 40px;
+            font-size: 1.5em;
+            border-radius: 50px;
+            text-decoration: none;
+            box-shadow: 0 10px 30px rgba(37,211,102,0.4);
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+        }
+        .whatsapp-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(37,211,102,0.6);
+        }
+        .prices {
+            background: white;
+            padding: 60px 20px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+            margin-bottom: 50px;
+            text-align: center;
+        }
+        .price-card {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 40px 30px;
+            margin: 20px;
+            border-radius: 15px;
+            box-shadow: 0 15px 40px rgba(102,126,234,0.3);
+            transition: transform 0.3s ease;
+            min-width: 250px;
+        }
+        .price-card:hover {
+            transform: translateY(-10px);
+        }
+        .price {
+            font-size: 3em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .price-label {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        .specialties {
+            padding: 60px 20px;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2.5em;
+            color: white;
+            margin-bottom: 50px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .specialty-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        .specialty-item {
+            background: rgba(255,255,255,0.95);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border-right: 5px solid #667eea;
+        }
+        .specialty-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+        }
+        .specialty-title {
+            font-size: 1.5em;
+            color: #764ba2;
+            margin-bottom: 15px;
+        }
+        .specialty-list {
+            list-style: none;
+            padding: 0;
+        }
+        .specialty-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+            transition: color 0.3s ease;
+        }
+        .specialty-list li:hover {
+            color: #667eea;
+        }
+        .contact {
+            background: linear-gradient(135deg, #25D366, #128C7E);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(37,211,102,0.3);
+        }
+        .contact h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        footer {
+            background: rgba(0,0,0,0.8);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5em; }
+            .price-card { margin: 10px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">📚 BTEC Reports</div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>🎓 تقارير BTEC جاهزة للبيع</h1>
+            <p>أفضل التقارير الوطنية والدولية بأسعار تنافسية</p>
+            <a href="https://wa.me/962789475599?text=مرحبا، أريد شراء تقرير BTEC" class="whatsapp-btn" target="_blank">
+                📱 اطلب الآن +962789475599
+            </a>
+        </div>
+    </section>
+
+    <section class="prices">
+        <div class="container">
+            <h2 style="font-size: 2.5em; color: #333; margin-bottom: 40px;">💰 الأسعار</h2>
+            <div class="price-card">
+                <div class="price">10 د.أ</div>
+                <div class="price-label">لكل تقرير كامل</div>
+            </div>
+            <div class="price-card" style="background: linear-gradient(135deg, #f5576c, #f093fb);">
+                <div class="price">5 د.أ</div>
+                <div class="price-label">للتعديل على التقرير</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="specialties">
+        <div class="container">
+            <h2 class="section-title">🏆 جميع التخصصات المتوفرة</h2>
+            
+            <div class="specialty-grid">
+                <div class="specialty-item">
+                    <h3 class="specialty-title">🇯🇴 التخصصات الوطنية (National)</h3>
+                    <ul class="specialty-list">
+                        <li>✅ Business Management</li>
+                        <li>✅ IT & Computing</li>
+                        <li>✅ Health & Social Care</li>
+                        <li>✅ Engineering</li>
+                        <li>✅ Construction</li>
+                        <li>✅ Hospitality</li>
+                        <li>✅ Sport</li>
+                        <li>✅ Art & Design</li>
+                        <li>✅ Performing Arts</li>
+                        <li>✅ Childcare</li>
+                    </ul>
+                </div>
+                
+                <div class="specialty-item">
+                    <h3 class="specialty-title">🌍 التخصصات الدولية (International)</h3>
+                    <ul class="specialty-list">
+                        <li>✅ International Business</li>
+                        <li>✅ Digital Technologies</li>
+                        <li>✅ Applied Science</li>
+                        <li>✅ Engineering Design</li>
+                        <li>✅ Construction & Built Environment</li>
+                        <li>✅ Travel & Tourism</li>
+                        <li>✅ Sport & Exercise Science</li>
+                        <li>✅ Creative Media Production</li>
+                        <li>✅ Music Technology</li>
+                        <li>✅ Early Years</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <div class="container">
+            <h2>📲 تواصل معنا الآن</h2>
+            <p style="font-size: 1.3em; margin-bottom: 30px;">للطلب أو الاستفسار</p>
+            <a href="https://wa.me/962789475599?text=مرحبا، أريد معرفة المزيد عن تقارير BTEC" class="whatsapp-btn" style="background: #128C7E; font-size: 1.3em; padding: 20px 50px;" target="_blank">
+                اضغط هنا للتواصل 📱
+            </a>
+            <p style="margin-top: 20px; font-size: 1.1em;">رقم الواتساب: <strong>+962789475599</strong></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 BTEC Reports. جميع الحقوق محفوظة. | تقارير أصلية مضمونة الجودة</p>
+        </div>
+    </footer>
+</body>
+</html>
